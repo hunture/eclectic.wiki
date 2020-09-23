@@ -1,4 +1,4 @@
-# INTERVIEW QUESTIONS:
+## INTERVIEW QUESTIONS:
 **Aim**:  investigating the food habits of individuals, and different ways to increase commitment towards the problem space. 
 These are the sample questions for the interviews. 
 
