@@ -1,0 +1,1 @@
+Welcome to Team eclectic's wiki on FOOD WASTE. 
