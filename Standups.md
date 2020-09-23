@@ -1,9 +1,13 @@
 # Week 8
 ## What has been done?
 Throughout the previous weeks, we have been focusing on user and domain research and analyzing them. After this, we have revised the system design and requirements to build this application. 
+
 **Samyamta**: User Research (interviews) and Analysing. Git Documentation.
+
 **Xiaoqi**: 
+
 **Jiayu**: 
+
 **Yuqiao**:
 
 ## Future Plan
