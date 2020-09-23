@@ -49,16 +49,16 @@ As our concept is preventing food waste, we are trying to help people save the f
 **Scan food**
 NoSurplus includes this scan function which has high interaction with users. Users do not need to enter the name of the food. Using the scan function could automatically recognize what kind of food it is and calculate the expiration date. 
 
-**Look up the expiry date **
+**Look up the expiry date**
 Some of the food will show the expiry outside the packaging. There are other kinds of food that do not have expiry dates such as fresh food. Therefore, NoSurplus can calculate how many more days it will last by scanning the fresh food. 
 
 **Storage**
 There will be various ways to tell the user how to store different kinds of food. This can help food to live longer. For example, putting fresh food inside the container. The application will also have various inventory to see where the specific food is currently stored, making it easy for users to look up food they require.
 
-**Cooking recipes **
-Noplus supports the cooking tutorial for the user. Sometimes people don’t know how to cook food or are tired of the traditional way of cooking that may cause food to ot. These tutorials help people get more ideas about how to cook the food in different ways.
+**Cooking recipes**
+Noplus supports the cooking tutorial for the user. Sometimes people don’t know how to cook food or are tired of the traditional way of cooking that may cause food to rot. These tutorials help people get more ideas about how to cook the food in different ways.
 
-**Reminder (Notifications alerts) **
+**Reminder (Notifications alerts)**
 Consider that some people do not use this application every day. NoSurplus will automatically remind users  before the expiry date. This function helps people save lots of time which can remind people anytime at anyplace.
 
 **Location & Social (Share)**
