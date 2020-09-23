@@ -20,3 +20,6 @@ The main concern is the coding as it is the biggest weakness in the team. We are
 ***
 
 # Week 10
+## What has been done?
+## Future Plan
+## Concerns
