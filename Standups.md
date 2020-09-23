@@ -11,7 +11,7 @@ Throughout the previous weeks, we have been focusing on user and domain research
 **Yuqiao**:
 
 ## Future Plan
-Following this standup, we will each create our version of the application through a paper prototype and discuss it to create the final version. After this, we will do user testing and analyze it in the next studio meeting.
+Following this standup, we will each create our version of the application through a paper prototype and discuss it to create the final version. After this, we will do user testing and analyze it in the next studio meeting. By the next stand-up, we will be in the process of planning/creating mid-fid prototype.
 
 ## Concerns
 The main concern is the coding as it is the biggest weakness in the team. We are hoping to get everything done faster so we can have enough time for high fidelity prototype. 
