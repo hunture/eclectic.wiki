@@ -67,6 +67,6 @@ Color Scheme:
 
 ![color](https://i.ibb.co/mNKPJLx/Screen-Shot-2020-10-31-at-7-48-06-AM.png)
 
-Changed after feedback: The previous prototype had some negative feedback regarding the colors, and the background (image) in particular. The background has been replaced with white color. Moreover, as all the orange was replaced with green as it connotes the eco-friendliness of our application. The red signifies the expiry dates, and all the other texts and are in shades of grey for elegant and sleek
+Changed after feedback: The previous prototype had some negative feedback regarding the colors, and the background (image) in particular. The background has been replaced with white color. Moreover, as all the orange was replaced with green as it connotes the eco-friendliness of our application. The red signifies the expiry dates, and all the other texts and are Components in shades of grey for elegant and sleek look. 
 
 
