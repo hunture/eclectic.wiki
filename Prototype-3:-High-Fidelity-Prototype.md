@@ -1,8 +1,7 @@
 # High Fidelity Prototype
 The High-Fidelity prototype was created after the testing and evaluation of the Mid-Fidelity prototype. The main objective was to check the implementation, as well as the new interface. The social aspect of the application had mixed to confused reaction, hence, this feature's refinement and the update were one of the major changes for this prototype. The prototype was created using adobe xD by Samyamta Sen.
 
-## Features
-[Features Demo](https://www.canva.com/design/DAEL_cM7lqY/1DFC98EtLbX6kGnukz_qDw/view?utm_content=DAEL_cM7lqY&utm_campaign=designshare&utm_medium=link&utm_source=publishpresent)
+##[Features](https://www.canva.com/design/DAEL_cM7lqY/1DFC98EtLbX6kGnukz_qDw/view?utm_content=DAEL_cM7lqY&utm_campaign=designshare&utm_medium=link&utm_source=publishpresent)
 
 In total there are five main features that made up this application.
 1. Sign In
@@ -40,8 +39,9 @@ In total there are five main features that made up this application.
 
 
 
+### Color Scheme: 
 
+![color](https://i.ibb.co/mNKPJLx/Screen-Shot-2020-10-31-at-7-48-06-AM.png)
 
-# Testing
-# Evaluation
+Changed after feedback: The previous prototype had some negative feedback regarding the colors, and the background (image) in particular. The background has been replaced with white color. Moreover, as all the orange was replaced with green as it connotes the eco-friendliness of our application. The red signifies the expiry dates, and all the other texts and are in shades of grey for elegant and sleek
 
