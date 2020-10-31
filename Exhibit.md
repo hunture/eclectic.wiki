@@ -17,3 +17,7 @@ Food waste occurs when potentially edible food is being disposed of because it i
 ![](https://i.ibb.co/rZWgH9G/7721604013287-pic-hd.png)
 ![](https://i.ibb.co/vzBRtT1/7731604013287-pic-hd.png)
 # [PROOF OF CONCEPT PROTOTYPE](https://xd.adobe.com/view/18542ebc-f4c1-431f-8645-8b1b69e35fa3-4d07/?fullscreen)
+
+## FEEDBACK
+### Evaluation: [Link](https://github.com/hunture/eclectic/wiki/Testing-&-Evaluation#evaluation-2)
+![](https://i.ibb.co/stkSB2g/Screen-Shot-2020-10-31-at-7-40-03-AM.png)
