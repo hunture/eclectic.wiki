@@ -7,19 +7,32 @@ Another feedback was about the scan feature, the user said that it did not have 
 ## User Testing 
 **TAM (Technology Acceptance Model)**
 
+For our evaluation, we used interviews and TAM as research methods. 7 users were selected for TAM testing. We had users do specific tasks and conducted TAM testing and interviews afterward.
 
-For our evaluation, we used interviews and TAM as research methods. 7 users were selected for TAM testing. We had users do specific tasks and conducted TAM testing and interviews afterwards. 
-The main aims are Usefulness / Usability and Learnability.
+**Questions**
 
-We made Affinity Diagrams on miro board to analyse interview data.
+*
 
-The results we got from the research is that our application perceived usefulness, perceived ease of use is better compared to attitude and intention. Some basic functions such as users register, login, storage management, and reminder system receive decent feedback from users. A few questions in attitude and intention got high-disagreeability because a few users were concerned about the health problem when they shared food with strangers or lacked motivation for saving food. The overall aesthetics (on colors and background) did not receive positive feedback from interviews, we will make proper changes in the future. 
+
+**The main aims are:**
+* Usefulness
+* Usability 
+* Learnability.
+
+**Affinity Map**: [Miro board](https://miro.com/app/board/o9J_kkzXWQ4=/)
+
+<p align="center"><a href="https://imgbb.com/"><img src="https://i.ibb.co/F73nMJ9/311604108825-pic.jpg" alt="311604108825-pic" border="0"></a>
+
+<p align="center"><a href="https://imgbb.com/"><img src="https://i.ibb.co/sQ2zRSb/321604108892-pic.png" alt="321604108892-pic" border="0"></a>
+
+## Evaluation
+
+ The results we got from the research is that our application perceived usefulness, perceived ease of use is better compared to attitude and intention. Some basic functions such as users register, login, storage management, and reminder system receive decent feedback from users. A few questions in attitude and intention got high-disagreeability because a few users were concerned about the health problem when they shared food with strangers or lacked motivation for saving food. The overall aesthetics (on colors and background) did not receive positive feedback from interviews, we will make proper changes in the future. 
 
 We are going to make some changes according to those problems in the future. A motivational system will be developed. From the interview, we know many users need a system to reflect on how much food they have saved, such as a rewarding system, a ranking system. We can even combine that function with our social part, for example, to make a rank with friends to see who saves more food this month. This can be more motivated and can enhance social bonds, improve user experience, and encourage users to use our applications in the long term. 
 
 For the next step, we are going to decide what part we are going to code to make it functional. More evaluation will be conducted later.
 
-## Evaluation
 
 # Prototype 3
 ## User Testing 
