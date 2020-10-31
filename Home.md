@@ -26,4 +26,7 @@ All the documentation for noSurplus can be viewed here:
 
 [Standups](https://github.com/hunture/eclectic/wiki/Standups)
 
+[Reflection](https://github.com/hunture/eclectic/wiki/Reflection)
+
+
 ***
