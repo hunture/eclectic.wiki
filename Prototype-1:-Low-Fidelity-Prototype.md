@@ -2,6 +2,8 @@
 
 Based on the background research of food search, we found it is a serious issue that is existing in the world. We want to help people to reduce it. Before we do the low-fid prototype, we did user research and we found most people have the experience of throwing out the unfinished food. Then we move on to the target audience, according to our analysis, there are two big groups who create lots of food waste every day, restaurant and household. However, in our opinion, we think the restaurant is hard to control and sometimes they are intentional to waste as they hard to control the guest from leave leftovers, and it is hard to dispose of their leftovers as well. Therefore, the household is most suitable for our application. Our target audience will be a focus on individual households (housewives and people who are busy at work).
 
+For the low-fid prototype, we worked on the Figma. We made an original design which only include the function parts. Each member did at least 1 function for the low-fid prototype.
+
 
 ***
 
@@ -46,3 +48,8 @@ This can be considered as the social feature of this application which will allo
 
 
 ***
+
+
+## Future plan
+
+As most people said that our prototype is lack of color and aesthetic. We will then try to change the visual part to have a better user experience. In addition, some people state that our function is hard to understand such as the share part. She gave an idea, first one people share the knowledge about how to store food longer. Second one people share the recipe to public. We will listen and accept it and make future change for our next prototype.
