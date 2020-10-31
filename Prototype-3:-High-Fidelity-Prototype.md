@@ -3,6 +3,7 @@
 ##  [Interact with noSurplus (adobe xd Prototype)](https://xd.adobe.com/view/18542ebc-f4c1-431f-8645-8b1b69e35fa3-4d07/?fullscreen)
 ## [Features](https://www.canva.com/design/DAEL_cM7lqY/1DFC98EtLbX6kGnukz_qDw/view?utm_content=DAEL_cM7lqY&utm_campaign=designshare&utm_medium=link&utm_source=publishpresent)
 
+
 In total there are five main features that made up this application.
 
 1. **Sign In**
@@ -89,4 +90,10 @@ User Profile and Setting page has also been changed. Instead of having to scroll
 <p align="center"> User profile & settings
 <p align="center"><a href="https://ibb.co/DYPh01z"><img src="https://i.ibb.co/ypmtHNd/Screen-Shot-2020-10-31-at-11-02-37-AM.png" alt="Screen-Shot-2020-10-31-at-11-02-37-AM" border="0"></a>
 
+### Changes:
 
+We were initially considering coding in javascript, however, because of the limitation in time and skillset, adobe xd was chosen. However, here is the database created for js.
+
+<p align="center"><a href="https://imgbb.com/"><img src="https://i.ibb.co/Hp0NHhm/Screen-Shot-2020-10-31-at-3-15-50-PM.png" alt="Screen-Shot-2020-10-31-at-3-15-50-PM" border="0"></a>
+<p align="center"><a href="https://imgbb.com/"><img src="https://i.ibb.co/7p4Rcgx/Screen-Shot-2020-10-31-at-3-16-43-PM.png" alt="Screen-Shot-2020-10-31-at-3-16-43-PM" border="0"></a>
+<p align="center"><a href="https://ibb.co/t31Lnnp"><img src="https://i.ibb.co/FndHcc4/531603723372-pic.jpg" alt="531603723372-pic" border="0"></a>
