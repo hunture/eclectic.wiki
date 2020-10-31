@@ -5,6 +5,10 @@ Link to Adobe xd [https://xd.adobe.com/view/1ece98ec-7bb4-4bb8-ba57-1a5952c35e72
 
 Link to Figma: [https://www.figma.com/file/3ZbKdDumPqYQlQBCWWGtEs/noSurplus?node-id=0%3A1](https://www.figma.com/file/3ZbKdDumPqYQlQBCWWGtEs/noSurplus?node-id=0%3A1)
 
+## Revised functions 
+
+<a href="https://ibb.co/zSYPftJ"><img src="https://i.ibb.co/jL234jR/Screen-Shot-2020-10-31-at-3-37-07-PM.png" alt="Screen-Shot-2020-10-31-at-3-37-07-PM" border="0"></a>
+
 ## Home page
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/BL1wSHW/1.png" alt="1" border="0"></a>
