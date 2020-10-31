@@ -1,7 +1,50 @@
 # Prototype 1
 ## User Testing 
-Another feedback was about the scan feature, the user said that it did not have importance and suggested removing it from the navigation and adding it to the storage page. 
+
+Research **Domain**: Food Waste
+
+Research **Question**: How can mobile applicattion assist on helping reduce food waste?
+
+Prepare the **material** being used for the testing session:
+* Users
+* Consent Forms
+* Observation Notebook
+* Interview Questions
+
+The main **aims** of this testing are to get feedback on: 
+* Application Structure
+* User experience.
+
+**Questions**:
+
+1. Was noSurplus easy to use?
+2. Do you think noSurplus would help in keeping track of food?
+3. Do you think noSurplus would motivate you in reducing food waste?
+4. Was there any feature you found to be confusing?
+5. How did you find the navigation?
+
+**Tasks**
+
+1. Scan Apple. 
+2. Share Tomato.
+3. Request Banana in Share page.
+4. Go back to storage and use tomato.
+5. Go to grocery and add item. 
+
+**Results**
+
+1. Scan Apple: All users were able to do this task in a couple of seconds.
+2. Go to Storage and Share Tomato: 3 users went directly to Storage page, while 2 Users found it confusing and navigated to Share page to add items there. Functionally, both will give same results after Sharing. 
+3. Request Banana in Share page: Users found share page to be confusing, and had a spent the most time trying to do this task. 
+4. Go back to storage and use tomato: Users were able to do this task quickly and effectively.
+5. Go to grocery and add item: Users were able to navigate to grocery, however, they had problems in adding to grocery list.  
+
+
 ## Evaluation
+
+For the Low-fidelity testing, we used observation and interviews. In total, we tested 5 individuals.
+ Another feedback was about the scan feature, the user said that it did not have importance and suggested removing it from the navigation and adding it to the storage page. 
+
 
 # Prototype 2
 ## User Testing 
