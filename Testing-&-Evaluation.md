@@ -121,9 +121,9 @@ This document will be a guide for the evaluation of the prototype for noSurplus.
 * Can you clearly know the status of food by using this application?
 * Does this application include the most functions you need?
 * Which is your favorite part of this application?
-* Will you recommend it to your friends or use it to decrease food waste?
+* Will you recommend it to your friends or use it to decrease food waste? 
 
-**Result**: 
+**Results**: 
 
 <p align="center"><a href="https://ibb.co/F6ppP8b"><img src="https://i.ibb.co/fMJJcrY/131604104225-pic-hd.png" alt="131604104225-pic-hd" border="0"></a>
 <p align="center"><a href="https://ibb.co/ZdWSNg8"><img src="https://i.ibb.co/Jn5qCp7/141604104226-pic-hd.png" alt="141604104226-pic-hd" border="0"></a>
