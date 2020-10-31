@@ -42,8 +42,7 @@ The main **aims** of this testing are to get feedback on:
 
 ## Evaluation
 
-For the Low-fidelity testing, we used observation and interviews. In total, we tested 5 individuals.
- Another feedback was about the scan feature, the user said that it did not have importance and suggested removing it from the navigation and adding it to the storage page. 
+For the Low-fidelity testing, we used observation and interviews. In total, we tested 5 individuals. The most important insights from this prototype is the navigation being easy to use. However, some of the features had issues that negatively impacted User Experience: Grocery. While the Search feature had mixed reviews. Another feedback was about the scan feature, the user said that it did not have importance and suggested removing it from the navigation and adding it to the storage page. 
 
 
 # Prototype 2
