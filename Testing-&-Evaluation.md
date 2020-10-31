@@ -44,11 +44,13 @@ The main **aims** of this testing are to get feedback on:
 
 For Low-fidelity testing, we used observation and interviews. In total, we tested 5 individuals. The most important insights from this prototype is the navigation being easy to use. However, some of the features had issues that negatively impacted User Experience: Grocery. While the Search feature had mixed reviews. Another feedback was about the scan feature, the user said that it did not have importance and suggested removing it from the navigation and adding it to the storage page. 
 ![](https://i.ibb.co/DrF76zB/Screen-Shot-2020-10-31-at-2-15-31-PM.png)
+
+
 # Prototype 2
 ## User Testing 
 **TAM (Technology Acceptance Model)**
 
-For our evaluation, we used interviews and TAM as research methods. 7 users were selected for TAM testing. We had users do specific tasks and conducted TAM testing and interviews afterward.
+For our evaluation, we used interviews and TAM as research methods. 7 users were selected for TAM testing. We had users do specific tasks and conducted TAM testing and interviews afterward. We only conducted interviews for version 1, hence the testing protocol for that is not included.
 
 **The main aims are:**
 * Usefulness
@@ -72,20 +74,31 @@ For our evaluation, we used interviews and TAM as research methods. 7 users were
 * I will use noSurplus on a regular basis in the future.
 * I will strongly recommend others to use noSurplus.
 
+## Results
+### [Miroboard:](https://miro.com/app/board/o9J_kkzXWQ4=/)
+
+<p align="center"><a href="https://i.imgur.com/TjnuzAT.png/"><img src="https://i.imgur.com/TjnuzAT.png" alt="311604108825-pic" border="0"></a>
 
 
-
-
-
-
-
-**Affinity Map**: [Miro board](https://miro.com/app/board/o9J_kkzXWQ4=/)
 
 <p align="center"><a href="https://imgbb.com/"><img src="https://i.ibb.co/F73nMJ9/311604108825-pic.jpg" alt="311604108825-pic" border="0"></a>
 
 <p align="center"><a href="https://imgbb.com/"><img src="https://i.ibb.co/sQ2zRSb/321604108892-pic.png" alt="321604108892-pic" border="0"></a>
 
+
+
 ## Evaluation
+
+
+# Prototype 2: Version 1 vs. Version 2
+![](https://i.imgur.com/UuwTkDy.png)
+![](https://i.imgur.com/zwdxXTl.png)
+![](https://i.imgur.com/MWId0pU.png)
+![](https://i.imgur.com/rIARota.png)
+![](https://i.imgur.com/G2g9cfU.png)
+![](https://i.imgur.com/p4M2ND1.png)
+![](https://i.imgur.com/JZqI1bl.png)
+
 
  The results we got from the research is that our application perceived usefulness, perceived ease of use is better compared to attitude and intention. Some basic functions such as users register, login, storage management, and reminder system receive decent feedback from users. A few questions in attitude and intention got high-disagreeability because a few users were concerned about the health problem when they shared food with strangers or lacked motivation for saving food. The overall aesthetics (on colors and background) did not receive positive feedback from interviews, we will make proper changes in the future. 
 
