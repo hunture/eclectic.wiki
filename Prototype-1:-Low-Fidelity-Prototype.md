@@ -4,6 +4,7 @@ Based on the background research of food search, we found it is a serious issue 
 
 For the low-fid prototype, we worked on the Figma. We made an original design which only include the function parts. Each member did at least 1 function for the low-fid prototype.
 
+Link to Figma: [https://www.figma.com/file/lrdufsgpYTshn6HMU6JlYW/Untitled?node-id=0%3A1](https://www.figma.com/file/lrdufsgpYTshn6HMU6JlYW/Untitled?node-id=0%3A1)
 
 ***
 
