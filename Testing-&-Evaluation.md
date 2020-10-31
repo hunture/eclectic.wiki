@@ -90,7 +90,7 @@ For our evaluation, we used interviews and TAM as research methods. 7 users were
 ## Evaluation
 
 
-# Prototype 2: Version 1 vs. Version 2
+**Prototype 2: Version 1 vs. Version 2**
 ![](https://i.imgur.com/UuwTkDy.png)
 ![](https://i.imgur.com/zwdxXTl.png)
 ![](https://i.imgur.com/MWId0pU.png)
@@ -123,8 +123,6 @@ This document will be a guide for the evaluation of the prototype for noSurplus.
 *  remove food from storage
 *  rate the application
 
-**Affinity Map**: [Miro board](https://miro.com/app/board/o9J_kgnsLNU=/)
-
 ##
 
 **Survey Questions** :
@@ -136,9 +134,14 @@ This document will be a guide for the evaluation of the prototype for noSurplus.
 * Which is your favorite part of this application?
 * Will you recommend it to your friends or use it to decrease food waste? 
 
-**Results**: 
+### Results: 
+
+**Affinity Map**: [Miro board](https://miro.com/app/board/o9J_kgnsLNU=/)
+
+![](https://i.imgur.com/9azudpR.jpg)
 
 <p align="center"><a href="https://ibb.co/F6ppP8b"><img src="https://i.ibb.co/fMJJcrY/131604104225-pic-hd.png" alt="131604104225-pic-hd" border="0"></a>
+
 <p align="center"><a href="https://ibb.co/ZdWSNg8"><img src="https://i.ibb.co/Jn5qCp7/141604104226-pic-hd.png" alt="141604104226-pic-hd" border="0"></a>
 <p align="center"><a href="https://ibb.co/sqDMfnK"><img src="https://i.ibb.co/JHbM1Vv/151604104227-pic-hd.png" alt="151604104227-pic-hd" border="0"></a>
 
