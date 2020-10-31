@@ -1,5 +1,7 @@
 # Mid Fidelity Prototype
-Based on our system design principles, we used illustrators and Marvel app to develop our paper prototypes into medium-fidelity prototypes. Given the functionality of our the website, the theme should emphasize the ability to get a good experience through our well-designed UI. In addition, according to the opinion paper prototype evaluation, a number of functions that have been optimized and change Meet the expectations of users. The design and changes to the mid-fidelity prototype will be shown below.
+Based on our system design principles, we used illustrators and Figma app to develop our paper prototypes into medium-fidelity prototypes. Given the functionality of our the website, the theme should emphasize the ability to get a good experience through our well-designed UI. In addition, according to the opinion Low prototype evaluation, a number of functions that have been optimized and changed Meet the expectations of users. The design and changes to the mid-fidelity prototype will be shown below.
+
+Link to Figma: [https://www.figma.com/file/3ZbKdDumPqYQlQBCWWGtEs/noSurplus?node-id=0%3A1](https://www.figma.com/file/3ZbKdDumPqYQlQBCWWGtEs/noSurplus?node-id=0%3A1)
 
 ## 1.Home page
 
@@ -30,7 +32,7 @@ The main purpose of this function is to provide recording function for people to
 <a href="https://ibb.co/TB0Jqnn"><img src="https://i.ibb.co/kgDz6rr/20201031111846.png" alt="20201031111846" border="0"></a>
 <a href="https://ibb.co/Mnpr9Z3"><img src="https://i.ibb.co/0qZTQmd/20201031111916.png" alt="20201031111916" border="0"></a>
 
-This is the main feature in our software, this is a little refrigerator simulator.Here, users can more visually see the items left in the refrigerator and the expiration date of the food.
+This is the main feature in our software, this is a little refrigerator simulator. Here, users can more visually see the items left in the refrigerator and the expiration date of the food.
 * Finished food: Click the small square in front of the food, and then click delete
 * Food thrown away: Select the food and click the delete button
 * Shared food: After selecting food and quantity, the system will locate the food.Share information and submit it to the share page
