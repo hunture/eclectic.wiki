@@ -97,7 +97,7 @@ _Bachelor of IT-UX Design_
 * User Experience
 * Prototype Design
 * Front End Development
-Through this course, she is hoping to apply the lessons learned from theory and practical experience to the design of social and mobile applications. Her weakness lies in programming skills, she wants to overcome this by practicing these skills through this project.
+Through this course, she is hoping to apply the lessons learned from theory and practical experience to the design of social and mobile applications. 
 
 **Xiaoqi Wang**
 
