@@ -129,3 +129,8 @@ This document will be a guide for the evaluation of the prototype for noSurplus.
 <p align="center"><a href="https://ibb.co/ZdWSNg8"><img src="https://i.ibb.co/Jn5qCp7/141604104226-pic-hd.png" alt="141604104226-pic-hd" border="0"></a>
 <p align="center"><a href="https://ibb.co/sqDMfnK"><img src="https://i.ibb.co/JHbM1Vv/151604104227-pic-hd.png" alt="151604104227-pic-hd" border="0"></a>
 
+![](https://i.ibb.co/stkSB2g/Screen-Shot-2020-10-31-at-7-40-03-AM.png)
+
+## Evaluation
+
+As we did not get to conduct proper feedback/interview sessions, we will be evaluating our proof of concept prototype feedback from the exhibit.
