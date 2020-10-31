@@ -9,15 +9,34 @@ Another feedback was about the scan feature, the user said that it did not have 
 
 For our evaluation, we used interviews and TAM as research methods. 7 users were selected for TAM testing. We had users do specific tasks and conducted TAM testing and interviews afterward.
 
-**Questions**
-
-*
-
-
 **The main aims are:**
 * Usefulness
 * Usability 
 * Learnability.
+
+**Questions**
+
+* I can accomplish login.
+* I can accomplish using tomato in storage.
+* Sharing & Requesting food enhances my effectiveness in utilizing the app.
+* Expiry warnings enhance my efficiency in lowering food waste.
+* noSurplus scan enables me to add food to storage efficiently.
+* Overall, I find noSurplus useful.
+* Learning to use noSurplus is easy for me.
+* It is easy to use noSurplus  to share surplus food with others.
+* Overall, I believe noSurplus is easy to use.
+* In my opinion, it is desirable to use noSurplus.
+* I think it is good for me to use noSurplus.
+* Overall, my attitude towards noSurplus is favorable.
+* I will use noSurplus on a regular basis in the future.
+* I will strongly recommend others to use noSurplus.
+
+
+
+
+
+
+
 
 **Affinity Map**: [Miro board](https://miro.com/app/board/o9J_kkzXWQ4=/)
 
