@@ -42,9 +42,8 @@ The main **aims** of this testing are to get feedback on:
 
 ## Evaluation
 
-For the Low-fidelity testing, we used observation and interviews. In total, we tested 5 individuals. The most important insights from this prototype is the navigation being easy to use. However, some of the features had issues that negatively impacted User Experience: Grocery. While the Search feature had mixed reviews. Another feedback was about the scan feature, the user said that it did not have importance and suggested removing it from the navigation and adding it to the storage page. 
-
-
+For Low-fidelity testing, we used observation and interviews. In total, we tested 5 individuals. The most important insights from this prototype is the navigation being easy to use. However, some of the features had issues that negatively impacted User Experience: Grocery. While the Search feature had mixed reviews. Another feedback was about the scan feature, the user said that it did not have importance and suggested removing it from the navigation and adding it to the storage page. 
+![](https://i.ibb.co/DrF76zB/Screen-Shot-2020-10-31-at-2-15-31-PM.png)
 # Prototype 2
 ## User Testing 
 **TAM (Technology Acceptance Model)**
@@ -130,4 +129,3 @@ This document will be a guide for the evaluation of the prototype for noSurplus.
 <p align="center"><a href="https://ibb.co/ZdWSNg8"><img src="https://i.ibb.co/Jn5qCp7/141604104226-pic-hd.png" alt="141604104226-pic-hd" border="0"></a>
 <p align="center"><a href="https://ibb.co/sqDMfnK"><img src="https://i.ibb.co/JHbM1Vv/151604104227-pic-hd.png" alt="151604104227-pic-hd" border="0"></a>
 
-## Evaluation
