@@ -11,12 +11,12 @@ Link to Figma: [https://www.figma.com/file/3ZbKdDumPqYQlQBCWWGtEs/noSurplus?node
 
 The Homepage only has a simple background image and a login button, which is convenient for the user to understand the use of the website, reduce operational errors and confusion, and improve the user's sense of use.
 
-## 2. Login & Signin page
+## 2. Login & User page
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/sPsHr4F/20201031105348.png" alt="20201031105348" border="0"></a>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/fvdTbLW/20201031105950.png" alt="20201031105950" border="0"></a>
 
-Users need to enter an account to enter the main page of the software.Login accounts are necessary because each user is required to have their own account system in subsequent functions.Users can change their details (eg: name, address) in profile.You can also check the shelf life of the food on this page
+Users need to enter an account to enter the main page of the software.Login accounts are necessary because each user is required to have their own account system in subsequent functions. Users can change their details (eg: name, address) in profile. You can also check the shelf life of the food on this page
 
 ## 3. Functions
 
@@ -27,7 +27,9 @@ We mainly designed 4 functions, each of which is to help people save food.
 <a href="https://ibb.co/BqV0yWT"><img src="https://i.ibb.co/vZx03yL/20201031110447.png" alt="20201031110447" border="0"></a>
 <a href="https://ibb.co/0VgHYzz"><img src="https://i.ibb.co/tP7VY11/20201031110510.png" alt="20201031110510" border="0"></a>
 
-The main purpose of this function is to provide recording function for people to purchase.The user finds the food in today's shopping list in the search bar, selects the amount of food, and clicks the "add" button to add to the shopping list.After the user makes a purchase, he or she selects the food purchased today from the list.Click the "Buy" button, and the system will add the food to "Storage".
+The main purpose of this function is to provide a recording function for people to purchase. The user finds the food in today's shopping list in the search bar, selects the amount of food, and clicks the "add" button to add to the shopping list. After the user makes a purchase, he or she selects the food purchased today from the list. Click the "Buy" button, and the system will add the food to "Storage".
+Changes: Removed Scan from the Grocery List page. Redesigned most of this page by simplifying it. Removed the menus and added a search box instead. Add buy and delete buttons. 
+
 
 ### Storage
 
@@ -37,17 +39,23 @@ The main purpose of this function is to provide recording function for people to
 This is the main feature in our software, this is a little refrigerator simulator. Here, users can more visually see the items left in the refrigerator and the expiration date of the food.
 * Finished food: Click the small square in front of the food, and then click delete
 * Food thrown away: Select the food and click the delete button
-* Shared food: After selecting food and quantity, the system will locate the food.Share information and submit it to the share page
+* Shared food: After selecting food and quantity, the system will locate the food. Share information and submit it to the share page
+Changes: Combine Scan and Storage together on one page. Added a checkbox option that lets the user select multiple items at once.
+
+
 
 ### Scan
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/Mk9zJVB/20201031111931.png" alt="20201031111931" border="0"></a>
 
 This function is mainly for the convenience of users to add new food to the refrigerator. Users can scan and identify the barcode to add food to the system. The system will automatically identify items based on the barcode information, and users can also manually add the amount of food.
+Changes: Moved from a separate page in the navigation to the storage page. Removed this from the Grocery page.
 
 ### Share
 
 <a href="https://ibb.co/9NY9dyb"><img src="https://i.ibb.co/zrfhtPX/20201031113635.png" alt="20201031113635" border="0"></a>
 
-In this page, users can view food sharing needs, and people can exchange food here.Users can share more food than they can eat with others, which can reduce a lot of food waste
+On this page, users can view food sharing needs, and people can exchange food here. Users can share more food than they can eat with others, which can reduce a lot of food waste
+Changes: Added a pop-up box instead of changing pages. Also, the pop-box gives feedback to the user after Sharing/Requesting. Added “Share” & “Request” buttons on the Share page. Added feature to select the pick-up location.
+
 
