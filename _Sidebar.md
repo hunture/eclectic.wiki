@@ -5,3 +5,19 @@
 
 [User Research](https://github.com/hunture/eclectic/wiki/User-Research)
 ***
+
+**Prototype**
+
+[1: Low Fidelity](https://github.com/hunture/eclectic/wiki/Prototype-1:-Low-Fidelity-Prototype)
+
+[2: Mid Fidelity](https://github.com/hunture/eclectic/wiki/Prototype-2:-Mid-Fidelity-Prototype)
+
+[3: High Fidelity](https://github.com/hunture/eclectic/wiki/Prototype-3:-High-Fidelity-Prototype)
+
+[Testing & Evaluation](https://github.com/hunture/eclectic/wiki/User-Testing-&-Evaluation)
+
+##  [Exhibit](https://github.com/hunture/eclectic/wiki/Exhibit)
+
+[Future Plan](https://github.com/hunture/eclectic/wiki/Future-Plan)
+
+[Standups](https://github.com/hunture/eclectic/wiki/Standups)
