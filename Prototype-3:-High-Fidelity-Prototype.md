@@ -89,9 +89,4 @@ User Profile and Setting page has also been changed. Instead of having to scroll
 <p align="center"> User profile & settings
 <p align="center"><a href="https://ibb.co/DYPh01z"><img src="https://i.ibb.co/ypmtHNd/Screen-Shot-2020-10-31-at-11-02-37-AM.png" alt="Screen-Shot-2020-10-31-at-11-02-37-AM" border="0"></a>
 
-# Future Plan
-
-* Storage: Can see expired products that were not used.
-* Recipe feature. 
-* Reward feature (Statistics) 
 
