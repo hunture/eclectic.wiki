@@ -14,7 +14,7 @@
 
 [3: High Fidelity](https://github.com/hunture/eclectic/wiki/Prototype-3:-High-Fidelity-Prototype)
 
-[Testing & Evaluation](https://github.com/hunture/eclectic/wiki/User-Testing-&-Evaluation)
+[Testing & Evaluation](https://github.com/hunture/eclectic/wiki/Testing-&-Evaluation)
 
 [Exhibit](https://github.com/hunture/eclectic/wiki/Exhibit)
 
