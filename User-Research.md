@@ -32,6 +32,8 @@ Common themes were sorted out using the affinity map on Miro: https://miro.com/w
 ## Persona
 
 ![](https://i.ibb.co/4dJ0Twx/9931604115772-pic-hd.png)
+![](https://i.ibb.co/GTf6rpg/10091604118606-pic-hd.png)
+
 
 ## System Requirements & (Revised) Design Opportunies.:
 <a href="https://ibb.co/Yp1FmxG"><img src="https://i.ibb.co/9s1k67j/Screen-Shot-2020-10-31-at-3-32-06-PM.png" alt="Screen-Shot-2020-10-31-at-3-32-06-PM" border="0"></a>
