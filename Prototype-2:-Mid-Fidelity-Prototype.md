@@ -1,6 +1,7 @@
 # Mid Fidelity Prototype
-Based on our system design principles, we used illustrators and Figma app to develop our paper prototypes into medium-fidelity prototypes. Given the functionality of our the website, the theme should emphasize the ability to get a good experience through our well-designed UI. In addition, according to the opinion Low prototype evaluation, a number of functions that have been optimized and changed Meet the expectations of users. The design and changes to the mid-fidelity prototype will be shown below.
+Based on our system design principles, we used illustrators, adobe xd and Figma app to develop our paper prototypes into medium-fidelity prototypes. Given the functionality of our the website, the theme should emphasize the ability to get a good experience through our well-designed UI. In addition, according to the opinion Low prototype evaluation, a number of functions that have been optimized and changed Meet the expectations of users. This prototype had 2 versions. We worked on the first version in adobe xd while the low-fidelity testing was ongoing, and after the testing, we updated it in figma. The design and changes to the mid-fidelity prototype will be shown below.
 
+Link to Adobe xd [https://xd.adobe.com/view/1ece98ec-7bb4-4bb8-ba57-1a5952c35e72-4b9d/](https://xd.adobe.com/view/1ece98ec-7bb4-4bb8-ba57-1a5952c35e72-4b9d/)
 Link to Figma: [https://www.figma.com/file/3ZbKdDumPqYQlQBCWWGtEs/noSurplus?node-id=0%3A1](https://www.figma.com/file/3ZbKdDumPqYQlQBCWWGtEs/noSurplus?node-id=0%3A1)
 
 ## 1.Home page
