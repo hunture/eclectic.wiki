@@ -9,17 +9,9 @@ Link to Figma: [https://www.figma.com/file/3ZbKdDumPqYQlQBCWWGtEs/noSurplus?node
 
 <a href="https://ibb.co/zSYPftJ"><img src="https://i.ibb.co/jL234jR/Screen-Shot-2020-10-31-at-3-37-07-PM.png" alt="Screen-Shot-2020-10-31-at-3-37-07-PM" border="0"></a>
 
-
-# Prototype 2: Version 1 vs. Version 2
-![](https://i.imgur.com/UuwTkDy.png)
-![](https://i.imgur.com/zwdxXTl.png)
-![](https://i.imgur.com/MWId0pU.png)
-![](https://i.imgur.com/rIARota.png)
-![](https://i.imgur.com/G2g9cfU.png)
-![](https://i.imgur.com/p4M2ND1.png)
-![](https://i.imgur.com/JZqI1bl.png)
-
 ***
+
+# Version 2
 
 ## Home page
 
