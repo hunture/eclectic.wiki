@@ -19,4 +19,6 @@ We went through many of background research and user research, we also did lots 
 
 
 ***
+**Jiayu Li**: In the selection of domain select, I think our choice is very reasonable. In class we learned knowledge about mobile software and interactive design. The survey shows that food waste applications are not as popular as other social media applications, thus it also consistent with innovative characteristics. The advantage of mobile software is that it will let users’ portable, regardless of when and where to use, which provides convenience for those people who want to save food but don't know how to solve the problem
 
+The final test of our project met most of our expectations, with some unresolved shortcomings but we proved how to conduct design research through a "mobile software design approach". The process of perfecting the software through surveys of multiple users was essential to the prototype design. At the same time, we combine the imperfect factors in this field to create a new prototype. Critical reflection on the process can be very helpful in the future development of this field. On the other hand, I also found the shortcomings of the prototype through thinking and reflection. In the future learning, I can pay more attention to these shortcomings to prevent similar problems.
