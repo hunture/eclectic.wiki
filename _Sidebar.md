@@ -23,3 +23,5 @@
 [Future Plan](https://github.com/hunture/eclectic/wiki/Future-Plan)
 
 [Standups](https://github.com/hunture/eclectic/wiki/Standups)
+
+[Reflection](https://github.com/hunture/eclectic/wiki/Reflection)
