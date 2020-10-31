@@ -5,6 +5,41 @@ Based on the background research of food search, we found it is a serious issue 
 For the low-fid prototype, we worked on the Figma. We made an original design which only include the function parts. Each member did at least 1 function for the low-fid prototype.
 
 Link to Figma: [https://www.figma.com/file/lrdufsgpYTshn6HMU6JlYW/Untitled?node-id=0%3A1](https://www.figma.com/file/lrdufsgpYTshn6HMU6JlYW/Untitled?node-id=0%3A1)
+***
+
+### Functions
+
+* Scan food
+
+NoSurplus includes this scan function which has high interaction with users. Users do not need to enter the name of the food. Using the scan function could automatically recognize what kind of food it is and calculate the expiration date. 
+
+* Look up the expiry date 
+
+Some of the food will show the expiry outside the packaging. There are other kinds of food that do not have expiry dates such as fresh food. Therefore, NoSurplus can calculate how many more days it will last by scanning the fresh food. 
+
+* Storage
+
+Pantry, Refrigerator, Freezer.
+There will be various ways to tell the user how to store different kinds of food. This can help food to live longer. For example, putting fresh food inside the container. The application will also have various inventory to see where the specific food is currently stored, making it easy for users to look up food they require.
+
+* Reminder (Notifications alerts) 
+
+Consider that some people do not use this application every day. NoSurplus will automatically remind users  before the expiry date. This function helps people save lots of time which can remind people anytime at anyplace.
+
+* Location & Social (Share)
+
+This can be considered as the social feature of this application which will allow the user to share their leftover and surplus food to people living close by. This application will help the other users browse through and find food they need at a cheap price or free, which will attract people to the application (Bauer, Blankenship, Gingras, & Goetz, 2009). The share feature will also let users share recipes online.
+
+* Shopping list
+
+The user can check the expired products and finished products from their storage, and add it to the shopping list. This makes it easier for deciding a list for grocery shopping. 
+
+* Shopping recommendations / Comments
+
+Sometimes users waste food because the food tastes bad or tastes not like they expected. It is better when each time the application  gives users some recommendations on good quality food.
+
+
+
 
 ***
 
