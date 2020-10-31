@@ -3,11 +3,27 @@ All the documentation for noSurplus can be viewed here:
 
 ***
 
-[Concept Proposal](https://github.com/hunture/eclectic/wiki/Concept-Proposal)
+[Proposal](https://github.com/hunture/eclectic/wiki/Concept-Proposal)
 
 [User Research](https://github.com/hunture/eclectic/wiki/User-Research)
+***
 
-[Low Fidelity Prototype](https://github.com/hunture/eclectic/wiki/Low-Fidelity-Prototype)
+**Prototype**
 
+[1: Low Fidelity](https://github.com/hunture/eclectic/wiki/Prototype-1:-Low-Fidelity-Prototype)
+
+[2: Mid Fidelity](https://github.com/hunture/eclectic/wiki/Prototype-2:-Mid-Fidelity-Prototype)
+
+[3: High Fidelity](https://github.com/hunture/eclectic/wiki/Prototype-3:-High-Fidelity-Prototype)
+
+[Testing & Evaluation](https://github.com/hunture/eclectic/wiki/Testing-&-Evaluation)
+
+[Exhibit](https://github.com/hunture/eclectic/wiki/Exhibit)
+
+*** 
+
+[Future Plan](https://github.com/hunture/eclectic/wiki/Future-Plan)
+
+[Standups](https://github.com/hunture/eclectic/wiki/Standups)
 
 ***
