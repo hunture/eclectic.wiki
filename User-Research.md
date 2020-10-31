@@ -29,4 +29,9 @@ Common themes were sorted out using the affinity map on Miro: https://miro.com/w
 
 ***
 
+## Persona
+
+![](https://i.ibb.co/4dJ0Twx/9931604115772-pic-hd.png)
+
 ## System Requirements & (Revised) Design Opportunies.:
+
