@@ -24,9 +24,9 @@ _How often do you clear out the kitchen trash?_
 
 ## ANALYSIS:
 **Insights**: 
-Common themes were sorted out using affinity map on Miro: https://miro.com/welcomeonboard/cmJmzCQLnJ9hth7uZFePitswLpnEuE3RHGXSO6ZWxT8tg8wGjW47IFMgqb1CCvWI
+Common themes were sorted out using the affinity map on Miro: https://miro.com/welcomeonboard/cmJmzCQLnJ9hth7uZFePitswLpnEuE3RHGXSO6ZWxT8tg8wGjW47IFMgqb1CCvWI
 
 
 ***
 
-## System Requirements & (Revised) Design:
+## System Requirements & (Revised) Design Opportunies.:
