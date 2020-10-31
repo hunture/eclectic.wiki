@@ -7,7 +7,6 @@ All the documentation for noSurplus can be viewed here:
 
 [User Research](https://github.com/hunture/eclectic/wiki/User-Research)
 
-[Research process](https://github.com/hunture/eclectic/wiki/Research-process）
 ***
 
 **Prototype**
