@@ -76,46 +76,6 @@ This can be considered as the social feature of this application which will allo
 | **Final Prototype** | Based on the results of the previous iterations, the final prototype will be produced with additional materials.  | Week 12 |
 
 
-
-***
-
-
-# Team
-
-**Jiayu Li**
-
-_Bachelor of UX Design_
-* Writing & Documentation
-* UX design
-* Front End Development
-I think I am familiar with the design and the UI/UX part. I have learned web design and several programming languages, I also can do some of that. I am not good at programming, but I can help our team with it.
-
-**Samyamta Sen**
-
-_Bachelor of IT-UX Design_
-* Writing & Documentation
-* User Experience
-* Prototype Design
-* Front End Development
-Through this course, she is hoping to apply the lessons learned from theory and practical experience to the design of social and mobile applications. 
-
-**Xiaoqi Wang**
-
-_Master of Interaction Design_
-* Graphic design
-* UI design
-* Prototype design
-* Testing
-Her strengthens are UI design and prototype design at the front end. She can also do user testing and evaluation. Her weakness is programming but she is willing to learn. She hopes to improve her UX skills and gain practical experience from this course.
-
-**Yuqiao Yang**
-
-_Bachelor of IT-UX Design_
-* User Testing
-* Prototype testing & design
-* UI/UX design
-In her previous studies, she was mainly responsible for the design in a team. Therefore, her experiences focus on design in developing a work. Her skills include AI/PS. Her weakness is the programming language. She wants to get more idea about 
- 
 ***
 
 # Bibliography
