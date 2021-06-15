@@ -1,4 +1,4 @@
-`The High-Fidelity prototype was created after the testing and evaluation of the Mid-Fidelity prototype. The main objective was to check the implementation, as well as the new interface. The social aspect of the application had mixed to confused reaction, hence, this feature's refinement and the update were one of the major changes for this prototype. The prototype was created using adobe xD by Samyamta Sen.`
+`The High-Fidelity prototype was created after the testing and evaluation of the Mid-Fidelity prototype. The main objective was to check the implementation, as well as the new interface. The social aspect of the application had mixed to confused reaction, hence, this feature's refinement and the update were one of the major changes for this prototype. The prototype was created using adobe xD.`
 ##
 ##  [Interact with noSurplus (adobe xd Prototype)](https://xd.adobe.com/view/18542ebc-f4c1-431f-8645-8b1b69e35fa3-4d07/?fullscreen)
 ## [Features](https://www.canva.com/design/DAEL_cM7lqY/1DFC98EtLbX6kGnukz_qDw/view?utm_content=DAEL_cM7lqY&utm_campaign=designshare&utm_medium=link&utm_source=publishpresent)
